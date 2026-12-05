@@ -14,7 +14,7 @@ Every project has a live demo. Demos on free hosting can take about 50 seconds t
 
 ![About](./devanshi-github-profile/assets/about-life.svg?v=1)
 ![Stack](./devanshi-github-profile/assets/stack.svg?v=1)
-![ID](./devanshi-github-profile/assets/id-dashboard.svg?v=2)
+![ID](./id-dashboard.svg?v=2)
 ![Connect](./devanshi-github-profile/assets/connect.svg?v=1)
 
 <p align="center">
